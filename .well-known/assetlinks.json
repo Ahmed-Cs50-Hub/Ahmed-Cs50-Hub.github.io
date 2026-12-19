@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ahmedcs50hub.fitapp",
+      "sha256_cert_fingerprints": [
+        "9D:85:2B:03:BD:6B:68:4D:84:6C:2A:0E:CF:31:AD:04:E0:9A:1B:81:2F:E1:87:D9:72:E2:5F:67:6F:8C:09:B2"
+      ]
+    }
+  }
+]
